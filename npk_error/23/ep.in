@@ -1,0 +1,18 @@
+Electron-phonon coefficients for CeH10
+ &inputph
+  reduce_io = .true.
+  tr2_ph = 1.0d-14,
+  prefix = 'CeH10',
+  amass(1) = 140.1,
+  amass(2) = 1.008,
+  outdir = './tmp',
+  fildyn = 'CeH10.dyn',
+  fildvscf = 'dvscf',
+  alpha_mix(1) = 0.05
+  el_ph_sigma = 0.005,
+  el_ph_nsigma = 10,
+  electron_phonon = 'interpolated',
+  trans = .false.,
+  ldisp = .false.,
+ /
+-0.263004381922259E+00 -0.438340636537099E+00 0.613676891151939E+00
